@@ -1,0 +1,51 @@
+# Environment Variables & Secrets
+.env
+.env.local
+.env.production
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Backend (Maven/Spring Boot)
+server/target/
+server/.mvn/
+server/mvnw
+server/mvnw.cmd
+server/.idea/
+server/*.iml
+
+# Frontend (Node/Vue)
+client/node_modules/
+client/dist/
+client/.vite/
+client/.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
+*.tar.gz
+docker-compose.override.yml
+chatify-docker-images/
+chatify-images-*.tar.gz
+
+# Backup files
+*.backup
+*.bak
+*-backup-*
+
+# Database dumps
+*.dump
+*.sql
