@@ -341,32 +341,6 @@ Complete API documentation: [API_DOCS.md](API_DOCS.md)
 
 ---
 
-## 🎓 What I Learned
-
-Building this project taught me:
-
-- **Full-Stack Development** - End-to-end application development
-- **Real-Time Communication** - WebSocket protocol and STOMP
-- **Security Best Practices** - JWT, encryption, secure deployment
-- **Microservices Architecture** - Service separation and communication
-- **Docker & Containerization** - Multi-stage builds, orchestration
-- **DevOps Practices** - Automated deployment, monitoring, backups
-- **Production Deployment** - VPS setup, SSL, database backups
-- **Modern Frontend** - Vue 3 Composition API, state management
-
----
-
-## 💼 Why This Project Stands Out
-
-✅ **Production-Ready** - Not just a tutorial project, built for real deployment  
-✅ **Security-Conscious** - Implements industry-standard security practices  
-✅ **Well-Documented** - Extensive documentation for every aspect  
-✅ **Scalable Architecture** - Designed to handle growth  
-✅ **DevOps Integration** - Automated deployment and monitoring  
-✅ **Clean Code** - Follows SOLID principles and best practices  
-✅ **Modern Tech Stack** - Latest versions of frameworks and tools  
-
----
 
 ## 📄 License
 
@@ -376,23 +350,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Sreenath Yadav**
-
-- GitHub: [@sreenathyadavk](https://github.com/sreenathyadavk)
-- LinkedIn: [Sreenath Yadav](https://www.linkedin.com/in/sreenath-yadav-63359b392/)
-- Email: sreenathyadavk@gmail.com
-
+**Sreenath **
 ---
 
-## 🙏 Acknowledgments
-
-- Spring Boot team for the excellent framework
-- Vue.js community for the fantastic frontend tools
-- MongoDB for the flexible database solution
-- Docker for simplifying deployment
-- All open-source contributors
-
----
 
 <div align="center">
 
